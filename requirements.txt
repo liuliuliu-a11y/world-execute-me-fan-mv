@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+opencv-python>=4.9,<5
+fonttools>=4.48,<5
+moderngl>=5.10,<6
+glcontext>=3.0,<4
