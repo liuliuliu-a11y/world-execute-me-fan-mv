@@ -2,6 +2,8 @@
 
 Mili《world.execute(me);》非官方、非商业同人影像工程。四个版本使用同一条 60 fps 时间线。原画含 AI 生成内容，动画由 Canvas、OpenGL 与 GLSL 合成。
 
+**在哔哩哔哩观看**　[海的另一端](https://www.bilibili.com/video/BV15xC9zTEAv/) · [双星](https://www.bilibili.com/video/BV1GUCXzYEQi/) · [ASTRA 双语歌词版](https://www.bilibili.com/video/BV1hQCXz8ELU/) · [ASTRA 对白版](https://www.bilibili.com/video/BV1jrCXzMENd/)
+
 另有一组同曲作品，见 [全屏运行、代码叙事、机械兔双语、发条音乐盒四版源码与预览](orbit/)。这一组可以用 Python 独立渲染。
 
 ![海的另一端片名](docs/sea.jpg)
