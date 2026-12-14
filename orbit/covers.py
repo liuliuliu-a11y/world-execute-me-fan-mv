@@ -50,8 +50,11 @@ def rabbit():
  from score import scene as music_box
  g.begin(18.36)
  music_box(g)
- # Reposition the right-side title so the 4:3 preview keeps both sides of the title.
- g.texts=[((text, .671+(x-.721)*.85, y, width*.81, *args), kw)
+ # Keep the character and the full title within the center 4:3 crop.
+ from mesh import look
+ offset=-.62*look(g.eye,g.focus,g.roll)[0,:3]
+ g.eye=g.eye+offset;g.focus=g.focus+offset
+ g.texts=[((text, .69+(x-.721)*.75, y, width*.71, *args), kw)
           for (text,x,y,width,*args),kw in g.texts]
  g.render(False)
  pic=Image.frombytes('RGB',(2400,1350),g.out.read(components=3)).transpose(Image.Transpose.FLIP_TOP_BOTTOM)

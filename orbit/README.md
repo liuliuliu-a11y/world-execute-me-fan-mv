@@ -7,9 +7,9 @@ Mili《world.execute(me);》非官方、非商业同人 MV。按下 RUN 时，�
 | 版本 | 参数 | 可以从哪里开始看 |
 | --- | --- | --- |
 | [全屏运行版](https://www.bilibili.com/video/BV1pgC9z7Ewo/) | `live` | [输入和补全](live_edit.py) · [八次点击与切换](live_plan.py) · [运行结果](live_show.py) |
-| 代码叙事版 | `code` | [分镜](ion_score.py) · [绘制代码](script_ink.py) · [粒子形状](ion.vert) |
-| 机械兔中英双语版 | `bilingual` | [为字幕调整的镜头](vocal_score.py) · [逐词高亮](vocal_overlay.py) |
-| 发条音乐盒无字幕版 | `original` | [镜头](score.py) · [机械兔与星星](cast.py) · [场景](world.py) · [光照](surface.glsl) |
+| [代码叙事版](https://www.bilibili.com/video/BV1xwC9zXEtJ/) | `code` | [分镜](ion_score.py) · [绘制代码](script_ink.py) · [粒子形状](ion.vert) |
+| [机械兔中英双语版](https://www.bilibili.com/video/BV1RyCXzNEht/) | `bilingual` | [为字幕调整的镜头](vocal_score.py) · [逐词高亮](vocal_overlay.py) |
+| [发条音乐盒无字幕版](https://www.bilibili.com/video/BV12cC9zWEJQ/) | `original` | [镜头](score.py) · [机械兔与星星](cast.py) · [场景](world.py) · [光照](surface.glsl) |
 
 ## 先试播 10 秒
 
